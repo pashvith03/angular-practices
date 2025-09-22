@@ -1,0 +1,20 @@
+{
+  "Users": [
+    {
+      "firstname": "Virat",
+      "lastname": "Kohli",
+      "age": 23,
+      "phone": 1234567890,
+      "email": "ppashvith@gmail.com",
+      "id": "55b7"
+    },
+    {
+      "id": "a0ad",
+      "firstname": "Pashvith",
+      "lastname": "Panga",
+      "age": 35,
+      "phone": 9494098288,
+      "email": "ppasvithreddy@gmail.com"
+    }
+  ]
+}

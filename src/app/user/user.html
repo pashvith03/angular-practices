@@ -1,0 +1,60 @@
+<div class="form-container">
+  <label for="First_name" class="form-label">First Name</label>
+  <input type="text" [(ngModel)]='firstname'>
+
+  <label for="last_name" class="form-label">Last Name</label>
+  <input type="text" [(ngModel)]='lastname'>
+
+  <label for="age" class="form-label">Age</label>
+  <input type="number" [(ngModel)]='ageinp'>
+
+  <label for="Phone" class="form-label">Phone</label>
+  <input type="number" [(ngModel)]='phone'>
+
+  <label for="email" class="form-label">Email</label>
+  <input type="text" [(ngModel)]='email'>
+
+  <button (click)='clicked()' type="submit" class="btn">Submit</button>
+</div>
+
+<input type="text" #searchinput (input) = 'searchinput'>
+<p>{{searchinput.value}}</p>
+
+
+<!-- Table for displaying users -->
+<div class="table-container">
+  <table>
+    <thead>
+      <tr>
+        <th>First Name</th>
+        <th>Last Name</th>
+        <th>Age</th>
+        <th>Phone</th>
+        <th>Email</th>
+        <th>Actions</th>
+        <th>Date</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let user of user1 | pipes:searchinput.value" >   <!--| async -->
+         <td>{{user.firstname}}</td>
+        <td>{{user.lastname| impure}}</td>
+        <td>{{user.age}}</td>
+        <td>{{user.phone}}</td>
+        <td>{{user.email | titlecase}}</td>
+        <!-- <td>{{date}}</td>
+        <p>{{date | date : "dd-MM-yyyy hh:mm:ss a"}}</p> -->
+        <td>
+          <button class="action-btn edit" (click)="editbtn(user)">Edit</button>
+          <button class="action-btn delete" (click)="deletebtn(user.id)">Delete</button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+  <!-- <p>{{user1| json }}</p>
+<p>{{100 | currency:"EUR"}}</p> -->
+
+<p></p>
+
+</div>
+
